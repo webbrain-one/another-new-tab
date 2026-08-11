@@ -1,3 +1,5 @@
+
+
 # ANOTHER NEW Tab 另一个新标签页
 
 [今日诗词](https://www.jinrishici.com/) 与 [一言](https://hitokoto.cn/) 加持的新标签页。
@@ -22,7 +24,7 @@
 
 这样
 
-![Code - Donload Zip](/screenshots/github-download-zip.png)
+![Code - Download Zip](/screenshots/github-download-zip.png)
 
 然后这样
 
